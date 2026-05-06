@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="PulseStack — a modern AI-first platform to build, ship, and scale secure apps."
+    />
+    <title>PulseStack — Build Smart Solutions with AI</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+
+  <body>
+    <!-- Loading animation (bonus) -->
+    <div class="loader" aria-label="Loading" data-loader>
+      <div class="loader__inner" role="status" aria-live="polite">
+        <div class="loader__mark" aria-hidden="true"></div>
+        <p class="loader__text">Loading PulseStack…</p>
+      </div>
+    </div>
+
+    <a class="skip-link" href="#home">Skip to content</a>
+
+    <!-- Navbar -->
+    <header class="site-header" data-elevate>
+      <nav class="nav container" aria-label="Primary navigation">
+        <a class="brand" href="#home" aria-label="PulseStack home">
+          <span class="brand__mark" aria-hidden="true">PS</span>
+          <span class="brand__text">PulseStack</span>
+        </a>
+
+        <button
+          class="nav__toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-controls="nav-menu"
+          aria-expanded="false"
+          data-nav-toggle
+        >
+          <span class="nav__toggle-bars" aria-hidden="true"></span>
+        </button>
+
+        <div class="nav__menu" id="nav-menu" data-nav-menu>
+          <a class="nav__link" href="#home">Home</a>
+          <a class="nav__link" href="#features">Features</a>
+          <a class="nav__link" href="#about">About</a>
+          <a class="nav__link" href="#contact">Contact</a>
+
+          <a class="btn btn--sm btn--primary nav__cta" href="#contact">Get a demo</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="home" class="page">
+      <!-- Hero -->
+      <section class="hero section">
+        <div class="container hero__grid">
+          <div class="hero__content reveal reveal--up">
+            <p class="eyebrow">
+              <span class="dot" aria-hidden="true"></span> AI-first product studio
+            </p>
+            <h1 class="hero__title">
+              Build Smart Solutions with
+              <span class="gradient-text">AI</span>.
+            </h1>
+            <p class="hero__subtitle">
+              PulseStack helps startups and enterprises ship secure, scalable apps—faster.
+              From strategy to launch, we turn ideas into premium digital products.
+            </p>
+
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#contact">Get Started</a>
+              <a class="btn btn--ghost" href="#features">Learn More</a>
+            </div>
+
+            <div class="hero__meta">
+              <div class="meta">
+                <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+                <span>Security-first builds</span>
+              </div>
+              <div class="meta">
+                <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+                <span>Fast delivery cycles</span>
+              </div>
+              <div class="meta">
+                <i class="fa-solid fa-cloud" aria-hidden="true"></i>
+                <span>Cloud-native scale</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__media reveal reveal--right">
+            <div class="hero-card glass">
+              <div class="hero-card__top">
+                <div class="pill">
+                  <i class="fa-solid fa-sparkles" aria-hidden="true"></i>
+                  <span>Realtime Insights</span>
+                </div>
+                <div class="status">
+                  <span class="status__dot" aria-hidden="true"></span>
+                  <span>System Healthy</span>
+                </div>
+              </div>
+
+              <div class="hero-card__chart" aria-hidden="true">
+                <svg viewBox="0 0 520 220" role="img" aria-label="Product analytics">
+                  <defs>
+                    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="var(--accent)" stop-opacity="1" />
+                      <stop offset="1" stop-color="var(--accent2)" stop-opacity="1" />
+                    </linearGradient>
+                    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0" stop-color="rgba(255,255,255,0.00)" />
+                      <stop offset="1" stop-color="rgba(255,255,255,0.08)" />
+                    </linearGradient>
+                    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+                      <feGaussianBlur stdDeviation="6" result="blur" />
+                      <feColorMatrix
+                        in="blur"
+                        type="matrix"
+                        values="
+                          1 0 0 0 0
+                          0 1 0 0 0
+                          0 0 1 0 0
+                          0 0 0 0.8 0"
+                        result="glow"
+                      />
+                      <feMerge>
+                        <feMergeNode in="glow" />
+                        <feMergeNode in="SourceGraphic" />
+                      </feMerge>
+                    </filter>
+                  </defs>
+
+                  <rect x="0" y="0" width="520" height="220" fill="url(#g2)" rx="18" />
+
+                  <g opacity="0.18">
+                    <path d="M40 40 H480" stroke="white" stroke-width="1" />
+                    <path d="M40 80 H480" stroke="white" stroke-width="1" />
+                    <path d="M40 120 H480" stroke="white" stroke-width="1" />
+                    <path d="M40 160 H480" stroke="white" stroke-width="1" />
+                  </g>
+
+                  <path
+                    d="M40 170 C90 140, 130 150, 170 125 C210 98, 240 105, 270 85 C305 60, 350 78, 395 55 C430 38, 455 48, 480 35"
+                    fill="none"
+                    stroke="url(#g1)"
+                    stroke-width="5"
+                    stroke-linecap="round"
+                    filter="url(#glow)"
+                  />
+
+                  <path
+                    d="M40 170 C90 140, 130 150, 170 125 C210 98, 240 105, 270 85 C305 60, 350 78, 395 55 C430 38, 455 48, 480 35 L480 200 L40 200 Z"
+                    fill="url(#g1)"
+                    opacity="0.18"
+                  />
+                </svg>
+              </div>
+
+              <div class="hero-card__stats">
+                <div class="stat">
+                  <p class="stat__kpi">2.4x</p>
+                  <p class="stat__label">Faster releases</p>
+                </div>
+                <div class="stat">
+                  <p class="stat__kpi">99.9%</p>
+                  <p class="stat__label">Uptime ready</p>
+                </div>
+                <div class="stat">
+                  <p class="stat__kpi">SOC2</p>
+                  <p class="stat__label">Controls aligned</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero__glow" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features -->
+      <section id="features" class="section">
+        <div class="container">
+          <header class="section__header reveal reveal--up">
+            <h2 class="section__title">Features that ship your product faster</h2>
+            <p class="section__lead">
+              A modern stack, proven delivery, and a design-first mindset—built for real-world
+              teams.
+            </p>
+          </header>
+
+          <div class="features">
+            <article class="card glass reveal reveal--up">
+              <div class="card__icon">
+                <i class="fa-solid fa-brain" aria-hidden="true"></i>
+              </div>
+              <h3 class="card__title">AI Automation</h3>
+              <p class="card__text">
+                Streamline ops with intelligent workflows that reduce manual work and improve
+                accuracy.
+              </p>
+            </article>
+
+            <article class="card glass reveal reveal--up">
+              <div class="card__icon">
+                <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+              </div>
+              <h3 class="card__title">Scalable Architecture</h3>
+              <p class="card__text">
+                Cloud-native foundations with performance, observability, and resilience baked in.
+              </p>
+            </article>
+
+            <article class="card glass reveal reveal--up">
+              <div class="card__icon">
+                <i class="fa-solid fa-lock" aria-hidden="true"></i>
+              </div>
+              <h3 class="card__title">Security by Design</h3>
+              <p class="card__text">
+                Best-practice auth, encryption, and secure defaults from day one—no retrofits.
+              </p>
+            </article>
+
+            <article class="card glass reveal reveal--up">
+              <div class="card__icon">
+                <i class="fa-solid fa-pen-ruler" aria-hidden="true"></i>
+              </div>
+              <h3 class="card__title">Premium UI/UX</h3>
+              <p class="card__text">
+                A modern, accessible interface with thoughtful micro-interactions and consistency.
+              </p>
+            </article>
+
+            <article class="card glass reveal reveal--up">
+              <div class="card__icon">
+                <i class="fa-solid fa-rocket" aria-hidden="true"></i>
+              </div>
+              <h3 class="card__title">Launch Ready</h3>
+              <p class="card__text">
+                Deploy pipelines, monitoring, and production-grade configuration—ready to scale.
+              </p>
+            </article>
+
+            <article class="card glass reveal reveal--up">
+              <div class="card__icon">
+                <i class="fa-solid fa-headset" aria-hidden="true"></i>
+              </div>
+              <h3 class="card__title">Team Support</h3>
+              <p class="card__text">
+                Clear documentation, handover, and iterative improvements with a partner mindset.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="section section--muted">
+        <div class="container about">
+          <div class="about__media reveal reveal--left">
+            <div class="about__image glass">
+              <div class="about__badge">
+                <i class="fa-solid fa-award" aria-hidden="true"></i>
+                <span>Startup-ready</span>
+              </div>
+              <div class="about__grid" aria-hidden="true">
+                <div class="chip">
+                  <i class="fa-solid fa-code" aria-hidden="true"></i>
+                  <span>Web Apps</span>
+                </div>
+                <div class="chip">
+                  <i class="fa-solid fa-mobile-screen" aria-hidden="true"></i>
+                  <span>Mobile</span>
+                </div>
+                <div class="chip">
+                  <i class="fa-solid fa-database" aria-hidden="true"></i>
+                  <span>Backend</span>
+                </div>
+                <div class="chip">
+                  <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
+                  <span>AI</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about__content reveal reveal--up">
+            <h2 class="section__title">A partner for product and platform teams</h2>
+            <p class="section__lead">
+              We build modern products that feel premium, perform fast, and scale reliably. From
+              MVP to enterprise, PulseStack blends design, engineering, and AI to deliver value
+              quickly.
+            </p>
+
+            <div class="about__highlights">
+              <div class="highlight glass">
+                <h3 class="highlight__title">Mission</h3>
+                <p class="highlight__text">
+                  Help teams ship smarter software—securely, beautifully, and with confidence.
+                </p>
+              </div>
+              <div class="highlight glass">
+                <h3 class="highlight__title">Vision</h3>
+                <p class="highlight__text">
+                  Make intelligent, user-centered products the default—not the exception.
+                </p>
+              </div>
+            </div>
+
+            <div class="about__cta">
+              <a class="btn btn--primary" href="#contact">Talk to us</a>
+              <a class="btn btn--ghost" href="#features">See capabilities</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section">
+        <div class="container contact">
+          <header class="section__header reveal reveal--up">
+            <h2 class="section__title">Let’s build something great</h2>
+            <p class="section__lead">
+              Tell us about your product. We’ll reply within 24 hours with next steps.
+            </p>
+          </header>
+
+          <div class="contact__grid">
+            <form class="form glass reveal reveal--up" data-contact-form>
+              <div class="form__row">
+                <label class="label" for="name">Name</label>
+                <input
+                  class="input"
+                  id="name"
+                  name="name"
+                  type="text"
+                  placeholder="Your full name"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+
+              <div class="form__row">
+                <label class="label" for="email">Email</label>
+                <input
+                  class="input"
+                  id="email"
+                  name="email"
+                  type="email"
+                  placeholder="you@company.com"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+
+              <div class="form__row">
+                <label class="label" for="message">Message</label>
+                <textarea
+                  class="textarea"
+                  id="message"
+                  name="message"
+                  rows="5"
+                  placeholder="What are you building?"
+                  required
+                ></textarea>
+              </div>
+
+              <button class="btn btn--primary btn--block" type="submit">
+                Submit Message
+              </button>
+
+              <p class="form__note" role="status" aria-live="polite" data-form-status></p>
+            </form>
+
+            <aside class="contact__aside reveal reveal--right">
+              <div class="contact-card glass">
+                <h3 class="contact-card__title">Connect with us</h3>
+                <p class="contact-card__text">
+                  Follow for product drops, engineering insights, and AI best practices.
+                </p>
+
+                <div class="social">
+                  <a class="social__link" href="#" aria-label="Twitter / X">
+                    <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+                  </a>
+                  <a class="social__link" href="#" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                  </a>
+                  <a class="social__link" href="#" aria-label="GitHub">
+                    <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  </a>
+                  <a class="social__link" href="#" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                  </a>
+                </div>
+
+                <div class="contact-list">
+                  <div class="contact-item">
+                    <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                    <span>hello@pulsestack.dev</span>
+                  </div>
+                  <div class="contact-item">
+                    <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                    <span>Remote • Global</span>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Scroll-to-top (bonus) -->
+    <button class="to-top" type="button" aria-label="Scroll to top" data-to-top>
+      <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <div class="brand brand--footer">
+            <span class="brand__mark" aria-hidden="true">PS</span>
+            <span class="brand__text">PulseStack</span>
+          </div>
+          <p class="footer__text">
+            Premium product engineering for modern teams—AI, UI/UX, and cloud done right.
+          </p>
+        </div>
+
+        <div class="footer__links">
+          <p class="footer__title">Quick links</p>
+          <a href="#home">Home</a>
+          <a href="#features">Features</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer__social">
+          <p class="footer__title">Social</p>
+          <div class="social social--footer">
+            <a class="social__link" href="#" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+            </a>
+            <a class="social__link" href="#" aria-label="GitHub">
+              <i class="fa-brands fa-github" aria-hidden="true"></i>
+            </a>
+            <a class="social__link" href="#" aria-label="Twitter / X">
+              <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container footer__bottom">
+        <p>
+          © <span data-year></span> PulseStack. All rights reserved.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
